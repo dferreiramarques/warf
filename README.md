@@ -203,3 +203,7 @@ Studio One before calling it closed. The MIDI Output Device picker's direct
 
 Not started / explicitly out of scope for this version: polyphonic (chord) detection, pitch bend /
 portamento output for slides, a waveform or pitch-history display, macOS/AU build.
+
+## Privacy
+
+Nothing you create is sent to a server: your data stays in your browser. Privacy policy: <https://warf.monco.io/privacy.html>
